@@ -26,6 +26,15 @@ After GitHub Pages is enabled: **https://naif-ahmed-farghal.github.io/portfolio/
 - **Experience:** continuous port O&M experience through successive contractors.
 - **Capabilities and contact:** technical competencies, university studies, and professional contact links.
 
+## Updating the portfolio
+
+- **Automatic:** Footer copyright year is populated by `assets/site.js` from the visitor's current year; 2026 is the fallback when JavaScript is off.
+- **Manual factual changes:** Employment start/end dates, job titles, employment status, degree progress, actual experience duration and project outcomes must **never** be advanced automatically. Update these only after a real change.
+- **Projects:** Add a case study HTML file, then a matching card and link in `index.html#projects`.
+- **Photography:** Add approved photos to `assets/`, remove EXIF metadata, use original resolution, and add descriptive alt text. Do not stretch low-resolution copies.
+- **Public content:** Review company branding, coworker photos, operational data and permissions before publishing.
+- **Verification:** Check Home, `fiber-project.html`, `telecom-project.html`, `software-project.html`, images and mobile navigation after any change.
+
 ## Tech
 
 - Static HTML and CSS; no database, build pipeline, cookies, trackers, or paid dependencies.
