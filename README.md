@@ -41,3 +41,7 @@ After GitHub Pages is enabled: **https://naif-ahmed-farghal.github.io/portfolio/
 - No downloadable CV is linked yet: employment/availability details in the existing master CV need updating first.
 
 © Naif Farghal.
+
+## Photo quality update
+
+The five field photos are now uploaded from the original camera files at their original pixel dimensions (no upscaling). EXIF metadata is stripped; the site shows entire frames and offers click-to-open originals. The original source images vary in capture resolution, so optical sharpness still depends on the original photo.
