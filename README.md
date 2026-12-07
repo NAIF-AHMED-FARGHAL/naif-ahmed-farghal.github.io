@@ -4,9 +4,9 @@ A professional portfolio covering **industrial telecommunications, optical fiber
 
 ## Website
 
-Project: [NAIF-AHMED-FARGHAL/portfolio](https://github.com/NAIF-AHMED-FARGHAL/portfolio)
+Project: [NAIF-AHMED-FARGHAL/naif-ahmed-farghal.github.io](https://github.com/NAIF-AHMED-FARGHAL/naif-ahmed-farghal.github.io)
 
-After GitHub Pages is enabled: **https://naif-ahmed-farghal.github.io/portfolio/**
+Published personal site: **https://naif-ahmed-farghal.github.io/**
 
 ### Publishing with GitHub Pages
 
