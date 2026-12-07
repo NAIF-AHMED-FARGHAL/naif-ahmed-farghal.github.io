@@ -1,38 +1,42 @@
-# Naif Farghal — Professional Portfolio
+# Naif Farghal — Technical Portfolio
 
-A lightweight, accessible, mobile-friendly professional portfolio for industrial communications, telecom maintenance, fiber infrastructure, technical supervision and independent technology projects.
+A professional portfolio covering **industrial telecommunications, optical fiber infrastructure, preventive/corrective maintenance, technical supervision, and independent technology learning**.
 
-**Status:** First draft. The website files are committed, but GitHub Pages publishing must be enabled separately in the repository settings.
+## Website
 
-## Preview / publish
+Project: [NAIF-AHMED-FARGHAL/portfolio](https://github.com/NAIF-AHMED-FARGHAL/portfolio)
 
-Once GitHub Pages is enabled, the project website will be available at:
+After GitHub Pages is enabled: **https://naif-ahmed-farghal.github.io/portfolio/**
 
-`https://naif-ahmed-farghal.github.io/portfolio/`
+### Publishing with GitHub Pages
 
-To activate it:
+1. Go to **Settings → Pages** for this repository.
+2. Set **Build and deployment → Source** to **Deploy from a branch**.
+3. Select **main** and **/(root)**, then **Save**.
+4. Open the published URL displayed by GitHub, and check the site and photos load.
 
-1. Open the repository **Settings → Pages**.
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Select **main** and **/(root)**, then save.
-4. Wait for GitHub to show the published address and verify it opens on mobile and desktop.
+> Publishing is a separate configuration step. Having the files on GitHub doesn't necessarily mean the public site is live.
 
-GitHub Pages for this `portfolio` repository uses the project path `/portfolio/`. If the repository is later renamed to `NAIF-AHMED-FARGHAL.github.io`, it can become the root user website.
+## Portfolio contents
 
-## Contents
+- **Home:** career introduction and highlights.
+- **Selected work:** fiber connectivity initiative across four port buildings, Ericsson MD110 log-analysis automation, maintenance and technical coordination.
+- **Gallery:** curated, resized WebP photos from optical fiber splicing, distribution frames, and patch connections.
+- **Experience:** continuous port O&M experience through successive contractors.
+- **Capabilities and contact:** technical competencies, university studies, and professional contact links.
 
-- `index.html` — complete static site; no framework, build tools, trackers, or third-party scripts required.
+## Tech
 
-## Review before sharing publicly
+- Static HTML and CSS; no database, build pipeline, cookies, trackers, or paid dependencies.
+- Images stored under `assets/` as WebP without original EXIF metadata.
+- Accessible navigation and responsive desktop/mobile layouts.
 
-- Project examples are based on general professional experience; no client network diagrams, logs, IP addresses, phone extensions, or private operational data are published.
-- Field photographs, identifiable coworkers, equipment labels, and workplace images are **not published in this initial draft**. Use them only after workplace approval, privacy review, and removal of image metadata.
-- Verify current employment wording and public CV details before adding a resume download.
-- Later improvements: anonymized fiber case study, reviewed installation photos, splicing equipment photo, verified achievements, and selected software project links.
+## Accuracy & privacy
 
-## Links
+- This site is a **personal portfolio**, not an official publication of King Fahd Industrial Port or any employer.
+- It does not disclose internal network topology, passwords, PBX logs, IP addresses or configuration files.
+- Only publish field photos if the employer/site's confidentiality and photographic policies allow publication. Remove any image at an employer's request.
+- Project descriptions should reflect the creator's actual role; a team project is not represented as a solo project.
+- No downloadable CV is linked yet: employment/availability details in the existing master CV need updating first.
 
-- [LinkedIn](https://www.linkedin.com/in/nafrgahl/)
-- [GitHub profile](https://github.com/NAIF-AHMED-FARGHAL)
-
-Maintained as a personal professional portfolio. Not an official representation of King Fahd Industrial Port or any previous contracting company.
+© Naif Farghal.
