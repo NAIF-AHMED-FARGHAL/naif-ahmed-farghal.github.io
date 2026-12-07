@@ -1,58 +1,52 @@
-# Naif Farghal — Technical Portfolio
+# Naif Farghal | Technical Portfolio
 
-A professional portfolio covering **industrial telecommunications, optical fiber infrastructure, preventive/corrective maintenance, technical supervision, and independent technology learning**.
+**Industrial Communications · IT/OT Infrastructure · Technical Operations**
 
-## Website
+[**View the portfolio website**](https://naif-ahmed-farghal.github.io/) · [LinkedIn](https://www.linkedin.com/in/nafrgahl/)
 
-Project: [NAIF-AHMED-FARGHAL/naif-ahmed-farghal.github.io](https://github.com/NAIF-AHMED-FARGHAL/naif-ahmed-farghal.github.io)
+I'm a technical operations professional based in Yanbu, Saudi Arabia, with more than six years of experience supporting telecommunications and industrial electronics at King Fahd Industrial Port through operations and maintenance contractors.
 
-Published personal site: **https://naif-ahmed-farghal.github.io/**
+My background combines hands-on troubleshooting, fiber infrastructure, Ericsson MD110 telephony, preventive and corrective maintenance, and technical team coordination. I am also pursuing a B.Sc. in Computer Science and developing independent software projects.
 
-### Publishing with GitHub Pages
+## Selected work
 
-1. Go to **Settings → Pages** for this repository.
-2. Set **Build and deployment → Source** to **Deploy from a branch**.
-3. Select **main** and **/(root)**, then **Save**.
-4. Open the published URL displayed by GitHub, and check the site and photos load.
+| Project | Overview |
+| --- | --- |
+| [Fiber Connectivity & Field Work](https://naif-ahmed-farghal.github.io/fiber-project.html) | Fiber connectivity activities and coordination across port facilities, with selected photographs from field work. |
+| [Ericsson MD110 & Fault Analysis](https://naif-ahmed-farghal.github.io/telecom-project.html) | Industrial telephony maintenance and scripts developed to help review recurring PBX faults. |
+| [Idrak — Independent Software Product](https://naif-ahmed-farghal.github.io/idrak-project.html) | Incident and complaint management software under development, informed by operations experience and Computer Science studies. |
+| [Software & Infrastructure Lab](https://naif-ahmed-farghal.github.io/software-project.html) | Independent practice with Linux, Docker, networking and related systems. |
 
-> Publishing is a separate configuration step. Having the files on GitHub doesn't necessarily mean the public site is live.
+## Professional focus
 
-## Portfolio contents
+- **Telecommunications:** Ericsson MD110, enterprise telephony and distribution infrastructure.
+- **Infrastructure:** Fiber connectivity, cabling, fault isolation and technical coordination.
+- **Operations:** Preventive and corrective maintenance, incident follow-up, reporting and supervision.
+- **Software:** Python, PowerShell and independent web and infrastructure projects.
 
-- **Home:** career introduction and highlights.
-- **Professional profile, experience, capabilities and education:** core CV-style overview first. **Selected projects:** telecom, optical fiber, operations and independent software work.
-- **Gallery:** five curated, resized WebP photographs of fusion splicing, optical distribution, patching, indoor cable routing, and installation activity.
-- **Case studies:** fiber infrastructure, Ericsson MD110 / telecom maintenance, independent Idrak product, and home lab / software work.
-- **Experience:** continuous port O&M experience through successive contractors.
-- **Capabilities and contact:** technical toolkit, professional training (LinkedIn and CV verified), university studies, and contact links.
-- **LinkedIn data:** courses and certificates have been selectively summarized from the public profile. A past Saudi Council of Engineers credential with an expiry in September 2026 is deliberately **not presented as active**.
-- **Idrak:** privately developed software product, described as an independent SaaS venture in development; the site does not claim customers or revenue.
+The website includes a professional summary, experience, education, training and real photographs of selected field activities.
 
-## Updating the portfolio
+## About this repository
 
-- **Automatic:** Footer copyright year is populated by `assets/site.js` from the visitor's current year; 2026 is the fallback when JavaScript is off.
-- **Manual factual changes:** Employment start/end dates, job titles, employment status, degree progress, actual experience duration and project outcomes must **never** be advanced automatically. Update these only after a real change.
-- **Projects:** Add a case study HTML file, then a matching card and link in `index.html#projects`.
-- **Photography:** Add approved photos to `assets/`, remove EXIF metadata, use original resolution, and add descriptive alt text. Do not stretch low-resolution copies.
-- **Public content:** Review company branding, coworker photos, operational data and permissions before publishing.
-- **Verification:** Check Home, `fiber-project.html`, `telecom-project.html`, `software-project.html`, `idrak-project.html`, images and mobile navigation after any change.
+This repository contains the source of my personal website, published with **GitHub Pages**. It uses lightweight static HTML, CSS and a small amount of JavaScript, without an application server or database.
 
-## Tech
+| File | Purpose |
+| --- | --- |
+| [index.html](index.html) | Portfolio homepage |
+| [fiber-project.html](fiber-project.html) | Fiber infrastructure case study |
+| [telecom-project.html](telecom-project.html) | Telephony and maintenance case study |
+| [idrak-project.html](idrak-project.html) | Independent software product case study |
+| [software-project.html](software-project.html) | Software projects and infrastructure lab |
+| [assets/](assets/) | Portfolio images and supporting files |
 
-- Static HTML and CSS; no database, build pipeline, cookies, trackers, or paid dependencies.
-- Images stored under `assets/` as WebP without original EXIF metadata.
-- Accessible navigation and responsive desktop/mobile layouts.
+## Contact
 
-## Accuracy & privacy
+- **Location:** Yanbu, Saudi Arabia
+- **Email:** [na.frgahl@gmail.com](mailto:na.frgahl@gmail.com)
+- **LinkedIn:** [linkedin.com/in/nafrgahl](https://www.linkedin.com/in/nafrgahl/)
 
-- This site is a **personal portfolio**, not an official publication of King Fahd Industrial Port or any employer.
-- It does not disclose internal network topology, passwords, PBX logs, IP addresses or configuration files.
-- Only publish field photos if the employer/site's confidentiality and photographic policies allow publication. Remove any image at an employer's request.
-- Project descriptions should reflect the creator's actual role; a team project is not represented as a solo project.
-- No downloadable CV is linked yet: employment/availability details in the existing master CV need updating first.
+---
 
-© Naif Farghal.
+**Note:** This is a personal professional portfolio, not an official publication of King Fahd Industrial Port or any employer. The photographs illustrate selected field activities and are not intended to disclose confidential technical configurations.
 
-## Photo quality update
-
-The five field photos are now uploaded from the original camera files at their original pixel dimensions (no upscaling). EXIF metadata is stripped; the site shows entire frames and offers click-to-open originals. The original source images vary in capture resolution, so optical sharpness still depends on the original photo.
+© Naif Farghal. Portfolio content and photographs are not licensed for reuse.
