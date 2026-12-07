@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="theme-color" content="#102d34">
+<meta name="description" content="Idrak is an independent incident-management SaaS product by Naif Farghal, built from operations experience and Computer Science learning.">
+<title>Idrak — Independent SaaS Product | Naif Farghal</title>
+<style>
+:root{--dark:#102d34;--ink:#19343a;--text:#4e676b;--line:#dce5e1;--teal:#18786d;--paper:#f5f8f6;--mint:#c7e8db}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #20aa9e;outline-offset:4px}
+.container{max-width:1100px;margin:auto;padding:0 28px}
+.header{background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:74px}
+.brand{font-weight:840;letter-spacing:-.02em}.back{color:var(--teal);font-size:.86rem;font-weight:750}
+.hero{background:linear-gradient(135deg,#102d34,#1e4949);color:#fff;padding:80px 0 76px}
+.kicker{color:#a1ded1;text-transform:uppercase;font-size:.72rem;letter-spacing:.15em;font-weight:830}
+.hero-grid{display:grid;grid-template-columns:1fr .88fr;gap:55px;align-items:center}
+h1{font-size:clamp(2.5rem,5.2vw,4.5rem);line-height:1.08;letter-spacing:-.06em;margin:18px 0 24px}
+.hero p{color:#c9ddda;max-width:660px}
+.inline-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:25px}
+.inline-meta span{border:1px solid #5a8582;border-radius:50px;padding:6px 12px;color:#d1e9e3;font-size:.75rem}
+.flow-demo{border:1px solid #5b8583;border-radius:14px;background:#ffffff0d;padding:24px}
+.flow-demo strong{display:block;font-size:.79rem;letter-spacing:.11em;color:#b4e4d8;text-transform:uppercase;margin-bottom:18px}
+.flow-vertical{display:grid;gap:10px}.flow-step{display:flex;align-items:center;gap:13px;border:1px solid #628987;background:#ffffff12;padding:13px 15px;border-radius:9px;font-size:.9rem}
+.flow-step b{display:grid;place-items:center;border-radius:7px;background:#caede0;color:#19373c;min-width:29px;height:29px;font-size:.78rem}
+.flow-demo small{display:block;margin-top:15px;color:#aecdc5;font-size:.72rem}
+section{padding:75px 0;border-bottom:1px solid var(--line)}h2{font-size:clamp(1.9rem,3.5vw,2.8rem);line-height:1.18;letter-spacing:-.05em;margin:12px 0 21px}
+.lead{max-width:800px;color:var(--text);line-height:1.9}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:25px}
+.tile{background:#fff;padding:25px;border:1px solid var(--line);border-radius:11px}
+.tile .num{display:block;color:var(--teal);font-size:.77rem;font-weight:800}.tile h3{font-size:1.1rem;margin:9px 0}.tile p{font-size:.88rem;color:var(--text);margin:0}
+.section-alt{background:#eaf2ee}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.feature{background:#fff;border:1px solid #dce6e0;border-radius:10px;padding:22px}
+.feature h3{font-size:1.02rem;line-height:1.3;margin:0 0 9px}.feature p{font-size:.86rem;color:var(--text);margin:0}
+.technology{display:flex;flex-wrap:wrap;gap:9px;margin:25px 0 0}
+.tech{padding:9px 13px;border:1px solid #cbdfd8;background:#fff;color:#2d6661;font-size:.84rem;font-weight:650;border-radius:6px}
+.venture{background:#102d34;color:#fff}.venture h2{color:#fff}.venture p{color:#c4dad7}
+.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:25px}
+.principle{border-top:2px solid #6da99b;padding-top:15px}.principle b{font-size:.96rem}.principle p{font-size:.87rem;margin:7px 0 0;color:#c7dbd8}
+.disclaimer{padding:20px 23px;border-left:3px solid var(--teal);background:#e9f2ed;color:#546e6e;font-size:.88rem;line-height:1.75;margin-top:27px}
+.bottom-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:27px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border:1px solid #b7d7cf;border-radius:6px;font-size:.85rem;font-weight:800;background:#e2f3e9;color:#15393d}.btn.outline{background:transparent;color:#fff}
+.footer{background:#091c23;color:#acc8c4;padding:26px 0;font-size:.81rem}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.feature-grid{grid-template-columns:1fr 1fr}.hero{padding:62px 0}}
+@media(max-width:580px){.container{padding:0 20px}.nav{min-height:67px}.back{font-size:.79rem}.hero{padding:46px 0}.hero h1{font-size:2.75rem}.columns,.feature-grid,.principles{grid-template-columns:1fr}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<header class="header"><div class="container nav"><a class="brand" href="index.html">NAIF FARGHAL</a><a class="back" href="index.html#projects">← Back to portfolio</a></div></header>
+<main>
+<div class="hero"><div class="container hero-grid">
+<div>
+<div class="kicker">Independent product · Computer Science · Entrepreneurship</div>
+<h1>Idrak.<br>From operations experience to a software product.</h1>
+<p>Idrak is an independent incident and complaint-management platform I am developing. It grew from my experience with technical incidents, team coordination and the importance of clear follow-up in industrial operations.</p>
+<p>The project connects my Computer Science studies with a longer-term goal: learning how to build and validate a useful software business.</p>
+<div class="inline-meta"><span>Product in development</span><span>Independent venture exploration</span><span>Private source code</span></div>
+</div>
+<div class="flow-demo" aria-label="Conceptual incident management flow">
+<strong>Operational workflow / Concept</strong>
+<div class="flow-vertical">
+<div class="flow-step"><b>01</b> Report an incident</div>
+<div class="flow-step"><b>02</b> Assign a responsible team</div>
+<div class="flow-step"><b>03</b> Track progress and updates</div>
+<div class="flow-step"><b>04</b> Review history and reports</div>
+</div>
+<small>Illustrative workflow — not an application screenshot.</small>
+</div></div></div>
+<section><div class="container"><div class="kicker" style="color:var(--teal)">The problem & approach</div>
+<h2>Make responsibility and progress visible.</h2>
+<p class="lead">In operational work, the difficult part is not only reporting a problem. It is knowing who owns it, where it stands, what changed, and whether follow-up is complete. Idrak is an attempt to put those steps into one structured workflow rather than relying on scattered messages and manual tracking.</p>
+<div class="columns"><article class="tile"><span class="num">01 / Operational context</span><h3>Built from real workflow experience</h3><p>My background includes equipment faults, maintenance priorities, incident escalation and coordination of technical staff. Those experiences inform the product's problem definition; Idrak is not a system commissioned by my former employer.</p></article>
+<article class="tile"><span class="num">02 / Software learning</span><h3>A practical Computer Science project</h3><p>Working on Idrak has given me hands-on exposure to front-end systems, databases, permissions, testing, deployment workflows and how design choices affect real operations.</p></article></div>
+</div></section>
+<section class="section-alt"><div class="container"><div class="kicker" style="color:var(--teal)">Product work</div><h2>What the platform is being built to handle.</h2>
+<div class="feature-grid">
+<article class="feature"><h3>Incident intake & tracking</h3><p>Organized records with status, priority, ownership and supporting details.</p></article>
+<article class="feature"><h3>Assignment & coordination</h3><p>Task ownership, department-level workflows and responsibility changes.</p></article>
+<article class="feature"><h3>Roles & permissions</h3><p>Organization-scoped accounts and permission-based operations.</p></article>
+<article class="feature"><h3>Activity history</h3><p>Comments, work records and audit information to support traceability.</p></article>
+<article class="feature"><h3>Reports</h3><p>Operational summaries and export tools to support follow-up and review.</p></article>
+<article class="feature"><h3>Arabic & English</h3><p>A bilingual interface designed for users in different working contexts.</p></article>
+</div></div></section>
+<section><div class="container"><div class="kicker" style="color:var(--teal)">Technical implementation</div>
+<h2>Learning by designing the full workflow.</h2>
+<p class="lead">The project uses a modern web stack. I work on product direction, operational flows, implementation decisions and iterative testing, using AI-assisted development tools where useful. This does not mean every part was written manually without assistance.</p>
+<div class="technology"><span class="tech">Next.js</span><span class="tech">TypeScript / React</span><span class="tech">Supabase / PostgreSQL</span><span class="tech">Authentication</span><span class="tech">Row-Level Security</span><span class="tech">Permission checks</span><span class="tech">Testing & deployment</span></div>
+<div class="disclaimer">The platform includes organization-based access and permissions in its implementation. These are design features, not a claim that the product has undergone independent security certification.</div>
+</div></section>
+<section class="venture"><div class="container"><div class="kicker">Business direction</div>
+<h2>Exploring whether it can become a sustainable SaaS business.</h2>
+<p class="lead">Idrak is more than a class exercise for me. I am exploring whether its workflow can solve a real enough problem for organizations to pay for it. The work includes not just features, but usability, support, security responsibilities, pricing assumptions and ongoing maintenance.</p>
+<div class="principles"><div class="principle"><b>Start with a real problem</b><p>A product has to make daily work better, not just look impressive.</p></div><div class="principle"><b>Validate usefulness</b><p>Features and technical complexity do not prove market demand.</p></div><div class="principle"><b>Build responsibly</b><p>Reliability, privacy, support and maintenance matter in business software.</p></div></div>
+<p class="lead" style="font-size:.87rem;margin-top:30px">Current status: independent development and business exploration. No commercial traction, paying customers or external certification is claimed here.</p>
+<div class="bottom-links"><a class="btn" href="software-project.html">Other software & lab work ↗</a><a class="btn outline" href="index.html">Back to full portfolio</a></div>
+</div></section>
+</main>
+<footer class="footer"><div class="container">Naif Farghal · Personal project case study · <a href="mailto:na.frgahl@gmail.com">Contact</a></div></footer>
+</body>
+</html>

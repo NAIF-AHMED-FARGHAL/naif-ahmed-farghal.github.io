@@ -69,12 +69,35 @@ footer{background:#0b1b22;color:#b4c6c7;padding:23px 0;font-size:.78rem}.foot{di
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
 .project-illustration{min-height:250px;padding:30px;background:linear-gradient(135deg,#123039,#244b52);color:#e9f4f0;display:flex;flex-direction:column;justify-content:center;gap:14px}.ill-label{font-size:.73rem;font-weight:790;letter-spacing:.12em;color:#9fcdc4}.project-illustration strong{font-size:clamp(1.25rem,2.2vw,1.8rem);line-height:1.3;max-width:380px;letter-spacing:-.025em}.ill-flow{font-size:.87rem;color:#cdf0e8}.ill-flow span{padding:0 5px;color:#93d1c7}.project-illustration small{font-size:.7rem;color:#aec5c3}/* A11y, mobile navigation, future content */
 [id]{scroll-margin-top:108px}a,button{touch-action:manipulation}.links a{min-height:38px;display:inline-flex;align-items:center}.project-card:focus-within,.edu-card:focus-within{outline-offset:3px}@media(max-width:650px){[id]{scroll-margin-top:135px}.nav{position:relative}.links{row-gap:5px}.links a{min-height:34px}}
+
+/* Professional evidence and credential sections: responsive and future-friendly */
+.toolkit-block{margin-top:34px;padding-top:27px;border-top:1px solid var(--line)}
+.subhead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:18px}
+.subhead h3{font-size:1.38rem;margin:0}.subhead p{font-size:.83rem;color:var(--muted);margin:0}
+.toolkit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.toolkit-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px 24px}
+.toolkit-kind{display:block;color:var(--teal);font-size:.67rem;letter-spacing:.11em;font-weight:790;text-transform:uppercase}
+.toolkit-card h4{font-size:1.07rem;letter-spacing:-.02em;margin:9px 0 7px}
+.toolkit-card p{font-size:.86rem;color:#5d7478;line-height:1.75;margin:0}
+.credentials{background:#fff;border-block:1px solid var(--line)}
+.credential-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.credential{display:grid;grid-template-columns:52px 1fr;gap:13px;border:1px solid var(--line);border-radius:10px;padding:21px;background:#fafcfb;align-items:start}
+.credential-date{font-size:.84rem;color:var(--teal);font-weight:800}
+.credential h3{font-size:1.04rem;letter-spacing:-.015em;line-height:1.35;margin:0 0 8px}
+.credential p{font-size:.83rem;color:#61777a;margin:0;line-height:1.65}
+.credential small{font-size:.75rem;color:#7b6661;display:block;margin-top:6px}
+.venture-note{background:linear-gradient(130deg,#12333b,#1e4d4c);border-radius:13px;color:#f0f8f4;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;padding:27px 30px;margin-top:20px}
+.venture-note h3{font-size:1.24rem;margin:7px 0 9px}.venture-note p{color:#c5dcdb;max-width:780px;font-size:.91rem;line-height:1.75;margin:0}
+.venture-note a{display:inline-flex;align-items:center;justify-content:center;background:#d0eae1;color:#15383b;font-size:.84rem;font-weight:800;border-radius:6px;min-height:44px;padding:9px 16px;white-space:nowrap}
+.language-note{margin:23px 0 0;color:#5b7577;font-size:.89rem}
+@media(max-width:850px){.credential-grid{grid-template-columns:1fr}.venture-note{grid-template-columns:1fr}.subhead{display:block}.subhead p{margin-top:6px}}
+@media(max-width:650px){.toolkit-grid{grid-template-columns:1fr}.credential{padding:18px}.venture-note{padding:23px}}
 </style>
 </head>
 <body>
 <header class="site-head"><div class="wrap nav">
 <a class="identity" href="#top"><span class="monogram">NF</span> NAIF FARGHAL</a>
-<nav class="links" aria-label="Main"><a href="#profile">Profile</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#photos">Field work</a><a href="#contact">Contact</a></nav>
+<nav class="links" aria-label="Main"><a href="#profile">Profile</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#photos">Field work</a><a href="#credentials">Training</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main id="top">
 <section class="hero" aria-labelledby="hero-name"><div class="wrap hero-layout">
@@ -98,7 +121,7 @@ footer{background:#0b1b22;color:#b4c6c7;padding:23px 0;font-size:.78rem}.foot{di
 <div><div class="eyebrow">01 / Professional profile</div><h2>Experience built in a working industrial environment.</h2>
 <p>My background is in industrial electronics and telecommunications, with experience at King Fahd Industrial Port, Yanbu, through successive operations and maintenance contractors. I've worked on service continuity, communication systems, fiber infrastructure, fault follow-up, and technical reporting.</p>
 <p>My responsibilities expanded into coordinating six technicians, planning maintenance activities, and working with stakeholders and service providers. I also built scripts to support PBX log review and fault investigation.</p>
-<p>I hold a diploma in Industrial Electronics and Control and am currently studying for a B.Sc. in Computer Science.</p></div>
+<p>I hold a diploma in Industrial Electronics and Control and am currently studying for a B.Sc. in Computer Science. I also build independent software products to connect technical operations experience with practical development.</p></div>
 <aside class="panel"><h3>My technical focus</h3><div class="tags"><span class="tag">Ericsson MD110</span><span class="tag">Telecom maintenance</span><span class="tag">Fiber optics</span><span class="tag">Fault analysis</span><span class="tag">Python & PowerShell</span><span class="tag">IT / OT systems</span><span class="tag">Technical supervision</span><span class="tag">Linux & networks</span></div></aside>
 </div></section>
 <section id="experience" class="experience"><div class="wrap">
@@ -106,8 +129,8 @@ footer{background:#0b1b22;color:#b4c6c7;padding:23px 0;font-size:.78rem}.foot{di
 <p class="lead">Experience at the same port through successive operations-and-maintenance contractors. Contract dates are historical; current employment arrangements are not listed here.</p>
 <div class="timeline">
 <div class="role"><div class="year">2026</div><div><h3>Communications Supervisor & Electronics Coordinator</h3><p class="company">Najd Contracting · King Fahd Industrial Port, Yanbu</p><p>Coordinated communication and electronics maintenance priorities during an O&M contractor transition, including incident follow-up and reporting.</p></div></div>
-<div class="role"><div class="year">2023 – 2026</div><div><h3>Communications Supervisor & Electronics Coordinator</h3><p class="company">Madarat Al-Wusta Contracting · King Fahd Industrial Port, Yanbu</p><p>Supervised technical work for six technicians; followed Ericsson MD110 telephony maintenance, fiber connectivity activities, reports, fault investigations, and external service providers.</p></div></div>
-<div class="role"><div class="year">2020 – 2023</div><div><h3>Industrial Electronics & Telecommunications Technician</h3><p class="company">Globe Group · King Fahd Industrial Port, Yanbu</p><p>Performed troubleshooting and preventive/corrective maintenance on electronics, telephony infrastructure, cable distribution, and related systems.</p></div></div>
+<div class="role"><div class="year">2023 – 2026</div><div><h3>Communications Supervisor & Electronics Coordinator</h3><p class="company">Madarat Al-Wusta Contracting · King Fahd Industrial Port, Yanbu</p><p>Supervised a team of six technicians and coordinated Ericsson MD110 PBX support, fiber connectivity, preventive and corrective maintenance, technical reports, spare parts and external service-provider escalation, including STC, Huawei and Nokia contacts when needed. Also supported access-control and biometric attendance equipment.</p></div></div>
+<div class="role"><div class="year">2020 – 2023</div><div><h3>Industrial Electronics & Telecommunications Technician</h3><p class="company">Globe Group · King Fahd Industrial Port, Yanbu</p><p>Performed preventive and corrective maintenance on industrial electronics and telecom equipment, tracing device and cable faults, documenting corrective work and supporting distribution points and fiber endpoints.</p></div></div>
 </div></div></section>
 <section id="capabilities"><div class="wrap">
 <div class="eyebrow">03 / Core capabilities</div><h2>What I work with.</h2>
@@ -116,6 +139,15 @@ footer{background:#0b1b22;color:#b4c6c7;padding:23px 0;font-size:.78rem}.foot{di
 <div class="cap"><div class="number">02</div><h3>Infrastructure & Fiber</h3><p>Indoor/outdoor connectivity work, fiber coordination, termination exposure, cable routing, and patching.</p></div>
 <div class="cap"><div class="number">03</div><h3>Operations & Maintenance</h3><p>Preventive/corrective work, service incidents, reporting, spare parts, and technician supervision.</p></div>
 <div class="cap"><div class="number">04</div><h3>Software & Systems</h3><p>Python and PowerShell automation, Linux, Docker, networking practice, and web-system projects.</p></div>
+</div>
+<div class="toolkit-block">
+  <div class="subhead"><h3>Equipment, systems & tools</h3><p>Separated by hands-on work, exposure, and independent practice.</p></div>
+  <div class="toolkit-grid">
+    <article class="toolkit-card"><span class="toolkit-kind">Industrial experience</span><h4>Telephony & distribution</h4><p>Ericsson MD110 PBX, Dialog 3211/3212/3213, LSA-PLUS terminations, distribution points, tracing and punch-down tools.</p></article>
+    <article class="toolkit-card"><span class="toolkit-kind">Field work / connectivity</span><h4>Fiber & networking</h4><p>Fiber routing, patching and termination work, structured copper cabling, Ubiquiti LiteBeam 5AC Gen2, DZS GPON ONU configuration exposure.</p></article>
+    <article class="toolkit-card"><span class="toolkit-kind">Supporting experience</span><h4>Electronics & facilities</h4><p>Industrial fault tracing, access-control and biometric equipment, ZKTeco BioTime, and exposure to Siemens Desigo CC building systems.</p></article>
+    <article class="toolkit-card"><span class="toolkit-kind">Scripts / personal lab</span><h4>Software & infrastructure</h4><p>Python, PowerShell, Linux, Docker, Tailscale, Pi-hole, Unbound, Samba, DNS and web application development.</p></article>
+  </div>
 </div></div></section>
 <section id="projects" class="projects"><div class="wrap">
 <div class="section-top"><div><div class="eyebrow">04 / Selected projects</div><h2>Experience you can explore.</h2><p class="lead">Selected professional and independent work, with clear descriptions of my contribution.</p></div></div>
@@ -123,8 +155,8 @@ footer{background:#0b1b22;color:#b4c6c7;padding:23px 0;font-size:.78rem}.foot{di
 <article class="project-card"><div class="project-photo"><img src="assets/optical-distribution-frame-2026.webp" width="1536" height="1152" alt="Optical fiber distribution enclosure with arranged trays" loading="lazy"></div><div class="project-copy"><div class="eyebrow">Industrial infrastructure</div><h3>Fiber Connectivity Across Port Facilities</h3><p>Helped coordinate a fiber connectivity initiative across four port buildings, including site activities, team follow-up, and installation coordination.</p><a class="action-link" href="fiber-project.html">View the project and photos ↗</a></div></article>
 <article class="project-card"><div class="project-illustration" aria-label="Illustrative workflow for PBX fault-log analysis"><span class="ill-label">ERICSSON MD110 · MAINTENANCE</span><strong>From PBX records to fault patterns.</strong><span class="ill-flow">Log export <span aria-hidden="true">→</span> Review <span aria-hidden="true">→</span> Follow-up</span><small>Conceptual workflow — not real operational records</small></div><div class="project-copy"><div class="eyebrow">Telecom maintenance & automation</div><h3>Ericsson MD110 & Fault Log Analysis</h3><p>Maintained telephony infrastructure and wrote scripts to export and analyze PBX records for recurring alarms and troubleshooting follow-up.</p><a class="action-link" href="telecom-project.html">View the telecom case study ↗</a></div></article>
 <article class="project-card text-only"><div class="project-top">Technical Operations & Team Coordination</div><div class="project-copy"><div class="eyebrow">Maintenance · Supervision</div><h3>Keeping Services Running</h3><p>Coordinating technicians, work orders, preventive and corrective maintenance, incident escalation, supplier follow-up, and regular technical reporting.</p><a class="action-link" href="#experience">Explore professional experience ↗</a></div></article>
-<article class="project-card text-only"><div class="project-top">Software Projects & Infrastructure Lab</div><div class="project-copy"><div class="eyebrow">Independent learning · Computer science</div><h3>Idrak & Personal Systems Lab</h3><p>An independent incident-management web project, alongside practical experience with Linux, Docker and network services in a personal lab.</p><a class="action-link" href="software-project.html">Explore software & systems work ↗</a></div></article>
-</div></div></section>
+<article class="project-card text-only"><div class="project-top">IDRAK · INDEPENDENT SAAS PROJECT</div><div class="project-copy"><div class="eyebrow">Computer science · Product development</div><h3>Idrak — Incident Management Platform</h3><p>Designing and developing an incident-management product with organization-based workflows, assignment, reporting and permissions. An independent attempt to turn operational experience into a useful software business.</p><a class="action-link" href="idrak-project.html">Explore the Idrak case study ↗</a></div></article>
+</div><div class="venture-note"><div><div class="eyebrow" style="color:#9fdecf">Independent development</div><h3>Building beyond my day job</h3><p>Idrak is the product I am exploring as a potential independent business. My personal Linux and networking lab supports the same goal: learning to design, build, operate and improve real systems.</p></div><a href="software-project.html">Software & lab work ↗</a></div></div></section>
 <section id="photos" class="field"><div class="wrap">
 <div class="eyebrow">05 / Documented field work</div><h2>Real work. Real equipment.</h2>
 <p class="lead">Selected photographs from installation, splicing and distribution work. Open a photo to view the complete image.</p>
@@ -137,15 +169,29 @@ footer{background:#0b1b22;color:#b4c6c7;padding:23px 0;font-size:.78rem}.foot{di
 </div>
 <p class="gallery-note">Selected photographs of equipment and activities, not a complete site layout.</p>
 </div></section>
-<section id="education" class="education"><div class="wrap"><div class="eyebrow">06 / Education & development</div><h2>Connecting practical experience with Computer Science.</h2>
+
+<section id="credentials" class="credentials"><div class="wrap">
+<div class="eyebrow">06 / Professional training</div>
+<h2>Training that supports the work.</h2>
+<p class="lead">A selected record of completed courses and professional development, based on my published LinkedIn credentials and CV. These are course completions, not claims of vendor certification.</p>
+<div class="credential-grid">
+  <article class="credential"><span class="credential-date">2025</span><div><h3>Project Management Professional (PMP) Exam Preparation</h3><p>35 contact hours · Technical and Vocational Training Corporation</p><small>Exam preparation course — not PMP certification</small></div></article>
+  <article class="credential"><span class="credential-date">2025</span><div><h3>HTML & CSS</h3><p>Tuwaiq Academy · Two introductory courses</p></div></article>
+  <article class="credential"><span class="credential-date">2024</span><div><h3>Python 101</h3><p>Tuwaiq Academy</p></div></article>
+  <article class="credential"><span class="credential-date">2024</span><div><h3>English Language Program</h3><p>CIP English School</p></div></article>
+  <article class="credential"><span class="credential-date">2019</span><div><h3>Cyber Security Fundamentals</h3><p>Community Service & Continuing Education Center, University College of Applied Sciences</p></div></article>
+  <article class="credential"><span class="credential-date">2019</span><div><h3>Electricity & Extensions</h3><p>Community Service & Continuing Education Center, University College of Applied Sciences</p></div></article>
+</div>
+</div></section>
+<section id="education" class="education"><div class="wrap"><div class="eyebrow">07 / Education & development</div><h2>Connecting practical experience with Computer Science.</h2>
 <div class="edu-grid">
 <div class="edu-card"><b>IN PROGRESS</b><h3>B.Sc. Computer Science</h3><p>Prince Musaid bin Abdulrahman University (formerly Saudi Electronic University).</p></div>
 <div class="edu-card"><b>COMPLETED</b><h3>Diploma — Industrial Electronics & Control</h3><p>Technical College in Yanbu · GPA 4.23/5.00.</p></div>
 </div>
-<p class="lead" style="margin-top:23px">Additional training includes Python fundamentals, HTML/CSS, information security, and project management preparation.</p>
+<p class="language-note"><strong>Languages:</strong> Arabic (native) · English (working proficiency). Technical and academic development continues alongside professional work.</p>
 </div></section>
 <section id="contact" class="contact"><div class="wrap">
-<div class="eyebrow">07 / Contact</div><h2>Let's connect.</h2>
+<div class="eyebrow">08 / Contact</div><h2>Let's connect.</h2>
 <p>For professional discussions related to IT infrastructure, telecom, technical operations, networks and systems support.</p>
 <div class="buttons"><a class="button primary" href="mailto:na.frgahl@gmail.com">Email me ↗</a><a class="button secondary" href="https://www.linkedin.com/in/nafrgahl/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="button secondary" href="https://github.com/NAIF-AHMED-FARGHAL" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
 </div></section>

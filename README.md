@@ -22,9 +22,11 @@ After GitHub Pages is enabled: **https://naif-ahmed-farghal.github.io/portfolio/
 - **Home:** career introduction and highlights.
 - **Professional profile, experience, capabilities and education:** core CV-style overview first. **Selected projects:** telecom, optical fiber, operations and independent software work.
 - **Gallery:** five curated, resized WebP photographs of fusion splicing, optical distribution, patching, indoor cable routing, and installation activity.
-- **Case studies:** dedicated pages for fiber infrastructure and Ericsson MD110 / telecom maintenance.
+- **Case studies:** fiber infrastructure, Ericsson MD110 / telecom maintenance, independent Idrak product, and home lab / software work.
 - **Experience:** continuous port O&M experience through successive contractors.
-- **Capabilities and contact:** technical competencies, university studies, and professional contact links.
+- **Capabilities and contact:** technical toolkit, professional training (LinkedIn and CV verified), university studies, and contact links.
+- **LinkedIn data:** courses and certificates have been selectively summarized from the public profile. A past Saudi Council of Engineers credential with an expiry in September 2026 is deliberately **not presented as active**.
+- **Idrak:** privately developed software product, described as an independent SaaS venture in development; the site does not claim customers or revenue.
 
 ## Updating the portfolio
 
@@ -33,7 +35,7 @@ After GitHub Pages is enabled: **https://naif-ahmed-farghal.github.io/portfolio/
 - **Projects:** Add a case study HTML file, then a matching card and link in `index.html#projects`.
 - **Photography:** Add approved photos to `assets/`, remove EXIF metadata, use original resolution, and add descriptive alt text. Do not stretch low-resolution copies.
 - **Public content:** Review company branding, coworker photos, operational data and permissions before publishing.
-- **Verification:** Check Home, `fiber-project.html`, `telecom-project.html`, `software-project.html`, images and mobile navigation after any change.
+- **Verification:** Check Home, `fiber-project.html`, `telecom-project.html`, `software-project.html`, `idrak-project.html`, images and mobile navigation after any change.
 
 ## Tech
 
