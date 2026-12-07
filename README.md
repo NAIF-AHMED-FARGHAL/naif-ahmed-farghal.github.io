@@ -21,7 +21,8 @@ After GitHub Pages is enabled: **https://naif-ahmed-farghal.github.io/portfolio/
 
 - **Home:** career introduction and highlights.
 - **Selected work:** fiber connectivity initiative across four port buildings, Ericsson MD110 log-analysis automation, maintenance and technical coordination.
-- **Gallery:** curated, resized WebP photos from optical fiber splicing, distribution frames, and patch connections.
+- **Gallery:** five curated, resized WebP photographs of fusion splicing, optical distribution, patching, indoor cable routing, and installation activity.
+- **Case studies:** dedicated pages for fiber infrastructure and Ericsson MD110 / telecom maintenance.
 - **Experience:** continuous port O&M experience through successive contractors.
 - **Capabilities and contact:** technical competencies, university studies, and professional contact links.
 
